@@ -1,16 +1,38 @@
-# React + Vite
+# Aaryan Mengi — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website for **Aaryan Mengi**, a backend and full-stack software engineer based in Bengaluru, India.
 
-Currently, two official plugins are available:
+**Live site:** https://aaryan-gotham-portfolio.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## About
 
-## React Compiler
+I build backend APIs and full-stack web applications with Python/FastAPI, React and SQL. My experience includes building REST APIs for an enterprise API testing platform during a full-stack internship at Sonata Software, and research and development work at IIT Jammu.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React 19, Vite, JavaScript, ESLint
+- **Backend:** Python, FastAPI, Node.js, REST APIs
+- **Databases:** PostgreSQL, MySQL, SQL
+- **Tools and cloud:** Docker, Git, GitHub, CI/CD, Postman, AWS, Microsoft Azure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Featured projects
+
+- **AI Portfolio Tracker** — full-stack portfolio dashboard with React, FastAPI, live market data and Gemini-powered insights: https://github.com/Aaryanmengi80/AI-AI-STOCKFOLIO
+- **Rubik's Cube Solver** — Python solvers (IDA*, Kociemba, BFS) with a Flask web UI, OpenCV colour scanning and pytest tests: https://github.com/Aaryanmengi80/rubik-s-cube-solver
+- **Student Buddy** — Chrome extension that gives DSA hints on coding platforms without spoilers: https://github.com/Aaryanmengi80/student-buddy-extension
+
+## Run locally
+
+```bash
+git clone https://github.com/Aaryanmengi80/aaryan-gotham-portfolio.git
+cd aaryan-gotham-portfolio
+npm install
+npm run dev
+```
+
+Other scripts: `npm run build`, `npm run preview`, `npm run lint`.
+
+## Connect
+
+- GitHub: https://github.com/Aaryanmengi80
+- LinkedIn: https://www.linkedin.com/in/aaryanmengi
